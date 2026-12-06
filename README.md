@@ -1,6 +1,8 @@
 <div align="center">
 
 # ActWorld-JEPA
+
+[English](README.md) · [简体中文](README.zh-CN.md)
 ### Action-Conditioned JEPA World Models Meet Latent Planning<br>for End-to-End Autonomous Driving
 
 **[Ziying Song](https://openreview.net/profile?id=~Ziying_Song1)<sup>1,†</sup> · [Shengkai Zhang](https://openreview.net/profile?id=~Shengkai_Zhang4)<sup>2,†</sup> · [Caiyan Jia](https://openreview.net/profile?id=~Caiyan_Jia1)<sup>2</sup> · [Lei Yang](https://openreview.net/profile?id=~Lei_Yang10)<sup>1</sup> · [Lin Liu](https://openreview.net/profile?id=~Lin_Liu12)<sup>3</sup><br>[Yuchen Liu](https://openreview.net/profile?id=~Yuchen_Liu47)<sup>4</sup> · [Ziyang Liu](https://openreview.net/profile?id=~Ziyang_Liu3)<sup>5</sup> · [Zirui Li](https://openreview.net/profile?id=~Zirui_Li9)<sup>1</sup> · [Gang Wang](https://openreview.net/profile?id=~Gang_Wang56)<sup>6</sup> · [Peiliang Wu](https://openreview.net/profile?id=~Peiliang_Wu2)<sup>7</sup><br>[Li Wang](https://openreview.net/profile?id=~Li_Wang15)<sup>8</sup> · [Yadan Luo](https://openreview.net/profile?id=~Yadan_Luo1)<sup>9</sup> · [Chen Lv](https://openreview.net/profile?id=~Chen_Lv1)<sup>1,*</sup>**
@@ -73,27 +75,6 @@ configurations. See [evaluation details](docs/EVALUATION_PROTOCOLS.md) for the
 NAVSIM v2 scoring implementation and nuScenes averaging convention.
 
 ## Getting started
-
-### NAVSIM v1 极简复现
-
-1. 在 Linux + NVIDIA GPU 上克隆仓库，按 [v1 安装指南](docs/NAVSIM_V1_R383.md#installation) 建环境，准备 NAVTEST 数据、地图和上游视觉权重。
-2. 在仓库根目录按 [NAVSIM v1 下载步骤](docs/GETTING_STARTED.md#download-the-weights) 下载、解压并校验 R383（1 个主模型 + 4 个选择器）。在同一终端按 [启动配置](docs/NAVSIM_V1_R383.md#reproducing-r383-inference) 填好文件路径、输出目录和团队信息。
-3. 进入仓库的 `navsim/` 目录，运行：
-
-```bash
-ACTWORLD_WORKERS=1 bash scripts/evaluation/eval_actworld_jepa_r383.sh
-ls -lh "$ACTWORLD_OUTPUT_DIR/submission.pkl"
-```
-
-**本地算分**：把 `V1_METRIC_CACHE` 设为 v1 NAVTEST 计分缓存的绝对路径，在同一目录运行：
-
-```bash
-python navsim/planning/script/run_pdm_score_from_submission.py \
-  train_test_split=navtest submission_file_path="$ACTWORLD_OUTPUT_DIR/submission.pkl" \
-  metric_cache_path="$V1_METRIC_CACHE" output_dir="$ACTWORLD_OUTPUT_DIR/local-score"
-```
-
-结果在 `local-score/*.csv`。读取 `token=average` 行的 `score × 100`，即本次本地 PDMS。
 
 **Optional NAVSIM v1 acceleration:** the [FP32 inference runtime](docs/NAVSIM_V1_INFERENCE_ACCELERATION.md)
 provides equivalence-gated CUDA graphs and CPU selector kernels. Audited RTX 4090
