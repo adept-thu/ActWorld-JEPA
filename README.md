@@ -132,6 +132,10 @@ new hardware has not been independently validated.
 [Artifact hashes](artifact_manifest.json) ·
 [Release verification](docs/RELEASE_VERIFICATION.md)
 
+If you have trouble reproducing the reported results, scan the QR code below to contact me on WeChat. Please include the benchmark, the command you ran, and the error message or score you obtained.
+
+<img src="docs/assets/wechat-contact.jpg" alt="Scan to contact Ziying Song on WeChat about reproducing ActWorld-JEPA results" width="280">
+
 ## Acknowledgements and license
 
 We thank iPad, Drive-JEPA, NAVSIM, MomAD, SparseDrive and V-JEPA 2.
