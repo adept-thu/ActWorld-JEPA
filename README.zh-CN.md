@@ -2,6 +2,10 @@
 
 这份教程带你用作者发布的模型，在 NAVSIM v1 测试集上生成一份行车轨迹，再算出你自己的分数。你只需要按顺序点击、复制、发送。第一次做，先完成第 1 到第 5 步。
 
+**先看跟做视频**：[电脑横屏版（1 分 08 秒）](https://adept-thu.github.io/ActWorld-JEPA/assets/codex-navsim-v1-zh-landscape.mp4) · [手机竖屏版（32 秒）](https://adept-thu.github.io/ActWorld-JEPA/assets/codex-navsim-v1-zh-portrait.mp4)
+
+[下载视频里的跟做资料（ZIP）](https://adept-thu.github.io/ActWorld-JEPA/assets/codex-navsim-v1-starter-zh.zip)，解压后用 Codex 打开这个文件夹，从 `开始.md` 做起。如果想直接复制消息给 Codex，按下面五步操作。
+
 ## 1. 准备账号和电脑
 
 - **账号**：用能使用 Codex 的 ChatGPT 账号登录。平时已经用 ChatGPT，就用原来的账号。第一次使用，打开 [ChatGPT](https://chatgpt.com/) 注册。这套操作不用填写 API Key。
